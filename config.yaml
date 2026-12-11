@@ -1,15 +1,15 @@
-date: "12. 5. 2026"
+date: "13. 12. 2026"
 time: "19:00"
 
 location:
-  name: "Koncertní sál Pražské konzervatoře"
-  address: "Na Rejdišti 1, Praha 1 - Staré Město"
+  name: "Farní sbor Českobratrské církve evangelické"
+  address: "Korunní 1440/60, Praha 2 - Vinohrady"
 
 colors:
-  primary: "#4a148c"
-  secondary: "#6a1b9a"
-  background: "#c1a8d0"
-  background_light: "#c1a8d01a" 
+  primary: "#d84315"
+  secondary: "#f4511e"
+  background: "#f6c7ad"
+  background_light: "#f4511e14" 
 
 font: "'Open Sans', sans-serif"
 
